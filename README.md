@@ -5,4 +5,4 @@ Opisy aplikacji wewnętrznych (tylko na własne potrzeby sprzedawcy), wymagane p
 - [ArtRepricer](ArtRepricer.md)
 - Pomocnik sprzedaży (aplikacja do obsługi wiadomości) - opis zostanie dodany
 
-Kontakt: `<ADRES E-MAIL DO KONTAKTU - uzupełnić>`
+Kontakt: `yodeco@lim-czestochowa.com.pl`
