@@ -3,10 +3,10 @@
 Aplikacja wewnętrzna, tworzona wyłącznie na potrzeby własnych kont sprzedawcy. Nie jest udostępniana innym sprzedawcom
 ani nie świadczy usług osobom trzecim.
 
-- **Nazwa aplikacji w panelu Allegro:** `<NAZWA Z PANELU - uzupełnić>`
-- **Właściciel:** `<NAZWA FIRMY - uzupełnić>`
-- **Kontakt:** `<ADRES E-MAIL DO KONTAKTU - uzupełnić>`
-- **Nagłówek User-Agent:** `<NAZWA>/1.0 (+<adres tej strony>)`
+- **Nazwa aplikacji w panelu Allegro:** `Pobieranie cen sprzedaży i prowizji`
+- **Właściciel:** `LIM s.c.`
+- **Kontakt:** `yodeco@lim-czestochowa.com.pl`
+- **Nagłówek User-Agent:** `Pobieranie-cen-sprzedaży-i-prowizji/1.0 (+https://github.com/YoMan12/allegro-app-docs/)`
 
 ## Do czego służy
 Aplikacja pomaga prowadzić własną sprzedaż na Allegro: ustawia zakresy cen w regułach automatyzacji cen, sprawdza
