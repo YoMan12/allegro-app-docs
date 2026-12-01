@@ -19,9 +19,6 @@ Działa na prywatnym serwerze sprzedawcy.
 - Tokeny (w tym refresh token) są przechowywane wyłącznie na prywatnym serwerze sprzedawcy, z ograniczonym dostępem.
   Nie są udostępniane, kopiowane do repozytoriów ani wysyłane osobom trzecim.
 
-## Uprawnienia (scope) i uzasadnienie
-> Lista powinna być zgodna z uprawnieniami zaznaczonymi w panelu aplikacji - przed publikacją sprawdzić.
-
 | Uprawnienie | Po co |
 |---|---|
 | `allegro:api:sale:offers:read` | odczyt własnych ofert, ich parametrów, cen i reguł cenowych |
